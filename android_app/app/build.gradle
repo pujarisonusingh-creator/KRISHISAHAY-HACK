@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace 'com.krishisahay'
+    namespace = 'com.krishisahay'
     compileSdk 34
 
     defaultConfig {
@@ -16,7 +16,7 @@ android {
     }
 
     buildFeatures {
-        viewBinding true
+        viewBinding = true
     }
 }
 
