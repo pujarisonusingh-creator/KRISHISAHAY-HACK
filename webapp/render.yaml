@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: krishisahay-web
+    env: java
+    plan: free
+    buildCommand: ./gradlew bootJar
+    startCommand: java -jar build/libs/krishisahay-web-0.1.0.jar
+    envVars:
+      - key: JDBC_URL
+        value: jdbc:mysql://your-db-host:3306/krishisahay_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      - key: JDBC_USERNAME
+        value: root
+      - key: JDBC_PASSWORD
+        value: yourpassword

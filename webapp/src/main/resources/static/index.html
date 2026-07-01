@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KrishiSahay - Crop Advisory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.4.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">KrishiSahay</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="advisory.html">Crop Advisory</a></li>
+                <li class="nav-item"><a class="nav-link" href="#yield-section">Yield Prediction</a></li>
+                <li class="nav-item"><a class="nav-link" href="history.html">Advisory History</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<section class="hero-section text-white text-center py-5" id="home">
+    <div class="container">
+        <h1 class="display-5 fw-bold">KrishiSahay</h1>
+        <p class="lead mx-auto">Your Crop Advisory and Farmer Support System for smarter agriculture decisions.</p>
+        <a href="advisory.html" class="btn btn-light btn-lg mt-3 shadow">Get Advisory</a>
+    </div>
+</section>
+<section class="container py-5">
+    <div class="row gy-4">
+        <div class="col-lg-4">
+            <div class="card card-glow h-100">
+                <div class="card-body">
+                    <h5 class="card-title">AI Recommendation</h5>
+                    <p class="card-text">Smart rule-based crop suggestions for soil, season, and budget.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card card-glow h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Yield Prediction</h5>
+                    <p class="card-text">Get a fast yield score and visual progress bar for each crop.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card card-glow h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Farmer Dashboard</h5>
+                    <p class="card-text">Track history records, search filters, and delete outdated entries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="container py-5" id="yield-section">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h2>Yield Prediction Module</h2>
+            <p>Use soil, season and budget to estimate whether the recommendation has high, medium or low yield potential.</p>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-gradient" role="progressbar" style="width: 70%">High Yield</div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card card-glow p-4">
+                <h5>Weather widget</h5>
+                <p class="mb-0">Placeholder for local weather insights and farm planning.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="footer bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-0">KrishiSahay © 2026 | Crop advisory for Indian farmers</p>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.4.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -6,11 +6,11 @@ import retrofit2.http.Body
 import retrofit2.http.GET
 import retrofit2.http.POST
 
-// Request / Response data classes
-
 data class ChatRequest(val question: String, val language: String = "en")
 data class ChatResponse(val answer: String)
+
 data class ImageRequest(val image_base64: String)
+
 data class DiseaseResponse(
     val disease: String,
     val treatment: String,

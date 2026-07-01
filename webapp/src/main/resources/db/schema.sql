@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS krishisahay_db;
+USE krishisahay_db;
+
+CREATE TABLE IF NOT EXISTS recommendations (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  farmer_name VARCHAR(100) NOT NULL,
+  soil_type VARCHAR(50) NOT NULL,
+  season VARCHAR(50) NOT NULL,
+  budget VARCHAR(50) NOT NULL,
+  crop VARCHAR(100) NOT NULL,
+  yield_prediction VARCHAR(50) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

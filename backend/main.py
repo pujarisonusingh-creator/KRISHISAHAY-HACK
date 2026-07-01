@@ -1,10 +1,10 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from advisory_engine import get_advice
-from crop_disease_model import detect_disease
-from market_data_api import get_crop_prices
-from translation_service import translate_text
+from backend.advisory_engine import get_advice
+from backend.crop_disease_model import detect_disease
+from backend.market_data_api import get_crop_prices
+from backend.translation_service import translate_text
 import base64
 from io import BytesIO
 from PIL import Image
@@ -39,9 +39,17 @@ async def detect_disease_endpoint(request: ImageRequest):
     result = detect_disease(image)
     return result
 
+@app.get("/")
+async def root():
+    return {"message": "KrishiSahay API is running", "docs": "/docs"}
+
 @app.get("/crop-prices")
 async def crop_prices():
     return get_crop_prices()
+
+@app.get("/health")
+async def health_check():
+    return {"status": "healthy", "version": "1.0.0"}
 
 @app.get("/labour")
 async def labour_list():

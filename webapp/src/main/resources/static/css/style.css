@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #f6fff0 0%, #d8f5d8 100%);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #1d7a2c, #79c267);
+    padding: 6rem 0;
+}
+
+.card-glow {
+    border: none;
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+    background: rgba(255, 255, 255, 0.92);
+}
+
+.bg-gradient {
+    background: linear-gradient(90deg, #1e7b25 0%, #74c06b 100%);
+}
+
+.navbar-brand {
+    letter-spacing: 0.08rem;
+}
+
+.table-responsive {
+    backdrop-filter: blur(8px);
+}
+
+.table-hover tbody tr:hover {
+    background: rgba(34, 139, 34, 0.1);
+}
+
+.footer {
+    background: #113a1b;
+}
+
+button.btn, .form-control, .form-select {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button.btn:hover, .form-control:focus, .form-select:focus {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 4rem 0;
+    }
+}
