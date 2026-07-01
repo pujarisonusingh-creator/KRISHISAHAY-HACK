@@ -2,9 +2,5 @@ fastapi==0.109.0
 uvicorn==0.27.0
 python-multipart==0.0.9
 pillow==10.4.0
-faiss-cpu==1.14.3
-sentence-transformers==2.3.1
-google-generativeai==0.4.0
 numpy==1.26.3
 pydantic==2.5.3
-googletrans==4.0.0-rc1

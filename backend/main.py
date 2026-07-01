@@ -1,13 +1,20 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from backend.advisory_engine import get_advice
-from backend.crop_disease_model import detect_disease
-from backend.market_data_api import get_crop_prices
-from backend.translation_service import translate_text
 import base64
 from io import BytesIO
 from PIL import Image
+
+try:
+    from backend.advisory_engine import get_advice
+    from backend.crop_disease_model import detect_disease
+    from backend.market_data_api import get_crop_prices
+    from backend.translation_service import translate_text
+except ImportError:
+    from advisory_engine import get_advice
+    from crop_disease_model import detect_disease
+    from market_data_api import get_crop_prices
+    from translation_service import translate_text
 
 app = FastAPI(title="KrishiSahay API", version="1.0.0")
 
