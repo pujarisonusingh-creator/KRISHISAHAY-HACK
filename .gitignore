@@ -5,3 +5,37 @@ __pycache__/
 .venv/
 env/
 .pytest_cache/
+
+# Gradle / Spring Boot build output
+.gradle/
+**/.gradle/
+build/
+**/build/
+out/
+**/out/
+target/
+**/target/
+
+# Downloaded Gradle distributions and archives
+gradle-8.7/
+gradle-*.zip
+*.zip
+
+# Compiled binaries / generated class output
+bin/
+**/bin/
+*.class
+
+# IDE files
+.idea/
+**/.idea/
+*.iml
+.vscode/
+
+# Local machine config
+local.properties
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
